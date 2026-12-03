@@ -1,2 +1,8 @@
-# Python-Assignment-1-250000101039
-Python Programming Assignment 1 – 2nd Year, Section A | Roll No. 250000101039 | Jai Joshi | VMSB Uttarakhand Technical University
+Python programming Assignment 1-B.Tech
+
+Student Name: Jai Joshi
+Roll Number: 250000101039
+University: Veer Madho Singh Bhandari Uttarakhand Technical University
+Year: 2nd Year
+Section: A
+Branch: B.Tech CSE
